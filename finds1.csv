@@ -7,5 +7,10 @@ Sunny,Warm,High,Strong,Cool,Change,Yes
 
 
 
+Color,Texture,Label
+Green,Hard,Yes
+Orange,Hard,No
+Green,Soft,Yes
+Green,Hard,Yes
 
 
